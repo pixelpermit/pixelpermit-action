@@ -1,0 +1,22 @@
+name: Visual Review report
+description: Run Playwright visual tests and submit the comparison to the Visual Review GitHub App
+inputs:
+  api-url:
+    description: Base URL of the Visual Review service
+    required: true
+  admin-api-key:
+    description: Optional operator key for the operator's own repositories
+    required: false
+  report-path:
+    description: Output path for the generated JSON visual report
+    required: false
+    default: visual-report/visual-report.json
+  playwright-config:
+    description: Optional repository-relative Playwright configuration
+    required: false
+  baseline-sha:
+    description: Optional Git commit containing the baseline snapshots for the PR base
+    required: false
+runs:
+  using: node24
+  main: action/index.js
