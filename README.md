@@ -38,7 +38,7 @@ jobs:
           node-version: 22
       - run: npm ci
       - run: npx playwright install --with-deps chromium firefox webkit
-      - uses: Rennechr/pixelpermit-action@v1
+      - uses: pixelpermit/pixelpermit-action@v1
         with:
           api-url: https://review.pixelpermit.de
       - uses: actions/upload-artifact@v4
