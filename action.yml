@@ -1,5 +1,8 @@
-name: Visual Review report
-description: Run Playwright visual tests and submit the comparison to the Visual Review GitHub App
+name: PixelPermit Visual Review
+description: Run Playwright screenshot tests on pull requests and submit visual comparisons to PixelPermit for review
+branding:
+  icon: eye
+  color: blue
 inputs:
   api-url:
     description: Base URL of the Visual Review service
