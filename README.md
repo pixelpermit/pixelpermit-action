@@ -1,5 +1,18 @@
 # PixelPermit Visual Review – GitHub Action
 
+## Live Demo
+
+- **Live Demo PR #1:** https://github.com/pixelpermit/pixelpermit-playwright-demo/pull/1
+- **Hosted Visual Diff Report:** https://review.pixelpermit.de/github/review/2ee48b2a350f180b36634eba13e3e3d6f294d040911edf472d45c212b3c23872
+- **Website:** https://pixelpermit.de/en/
+
+![GitHub PR visual review summary comment](https://pixelpermit.de/assets/github-pr-comment.png)
+
+
+
+
+
+
 Catch unintended visual changes before deployment. This action runs your Playwright screenshot tests on every pull request, compares them with the baseline of the PR's base commit and submits the comparison to [PixelPermit](https://pixelpermit.de). PixelPermit posts the result as a check and opens review conversations in the pull request; reviewers approve or reject screenshot changes in the comparison report.
 
 - Website: https://pixelpermit.de
